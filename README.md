@@ -4,7 +4,7 @@ Bộ script demo cho báo cáo Chương 17. Mỗi demo đo **thời gian trung b
 
 ## Slide thuyết trình
 
-[`slide/Chuong17_CauTrucChiMuc.pptx`](slide/Chuong17_CauTrucChiMuc.pptx) – 25 slide: lý thuyết Chương 17 (mục I–VIII), 16 demo kèm biểu đồ trước/sau và bảng tổng hợp kết quả đo. Các ô `[__]` điền từ `SELECT … FROM dbo.v_BaoCao` sau khi chạy các file `.sql`.
+[`slide/Chuong17_CauTrucChiMuc.pptx`](slide/Chuong17_CauTrucChiMuc.pptx) – 25 slide: lý thuyết Chương 17 (mục I–VIII), 16 demo kèm kết quả đo thực tế trên SQL Server (biểu đồ trước/sau) và bảng tổng hợp kết quả.
 
 ## Yêu cầu
 
